@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Menu, X, ShieldCheck, Sparkles, Heart, Clock3, Star, Check, Phone, MapPin, Mail, Instagram, Facebook, Smile, Activity, Stethoscope, CalendarDays, ChevronDown, ArrowRight, Play, Plus } from "lucide-react";
 import ToothScene from "@/components/tooth-scene";
@@ -22,7 +22,7 @@ const faqs = [
 export default function Home() {
  const [menu,setMenu]=useState(false),[faq,setFaq]=useState<number|null>(0),[before,setBefore]=useState(48),[sent,setSent]=useState(false);
  const [form,setForm]=useState({name:"",email:"",phone:"",service:"Professional Cleaning",date:"",time:""});
- const submit=(e:React.FormEvent)=>{e.preventDefault();setSent(true)};
+ const submit=(e:FormEvent)=>{e.preventDefault();setSent(true)};
  return <main>
   <div className="announcement"><span className="pulse-dot"/> ACCEPTING NEW PATIENTS <span className="announce-divider"/> YOUR HEALTHIEST SMILE STARTS HERE <ArrowUpRight size={13}/></div>
   <header className="nav-wrap"><nav className="nav container"><a href="#home" className="brand"><span className="brand-mark"><Smile size={23}/></span><span>smile<span className="brand-light">care</span><small>DENTAL STUDIO</small></span></a>
