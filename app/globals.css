@@ -43,3 +43,30 @@
 @keyframes modalRise{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:900px){.hero-grid{gap:5px}.hero h1{font-size:clamp(48px,6.2vw,62px);letter-spacing:-3px}.hero-art{height:410px}.tooth-canvas{height:390px}}
 @media(max-width:700px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:0}.hero-copy{padding:0}.hero h1{font-size:clamp(50px,12vw,66px);letter-spacing:-3px;max-width:100%}.hero-art{height:330px;margin-top:12px}.tooth-canvas{height:320px}.booking-modal{padding:32px 22px 25px;border-radius:12px}.booking-modal h2{font-size:26px}}
+
+
+/* Google Reviews section */
+.google-reviews{background:#f3f9fc}
+.google-reviews-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+.google-reviews-head h2{font:600 clamp(42px,5vw,58px)/1.08 Manrope,sans-serif;letter-spacing:-3px;margin:18px 0 0}
+.google-reviews-head h2 em{font-style:normal;color:var(--blue)}
+.google-brand{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e2edf1;padding:14px 18px;border-radius:9px;box-shadow:0 8px 25px #315d7010}
+.google-g{font:800 34px Arial,sans-serif;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 25% 48%,#fbbc05 48% 72%,#ea4335 72% 88%,#4285f4 88%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.google-brand b,.google-brand small{display:block}
+.google-brand b{font:700 13px Manrope}
+.google-brand small{font-size:9px;color:#8296a0;margin-top:4px}
+.google-reviews-panel{display:grid;grid-template-columns:.72fr 1.28fr;background:#fff;border:1px solid #e2edf1;border-radius:12px;overflow:hidden;box-shadow:0 18px 55px #315d700d}
+.google-rating{padding:38px;border-right:1px solid #e8eff2;display:flex;flex-direction:column;justify-content:center}
+.google-rating-label{font-size:9px;font-weight:800;letter-spacing:1.6px;color:#7c97a3}
+.google-rating-score{font:800 54px/1.2 Manrope;letter-spacing:-2px;margin-top:12px;color:var(--ink)}
+.google-rating-score span{font-size:17px;color:#8296a0;letter-spacing:0}
+.google-stars{font-size:25px;letter-spacing:4px;color:#e4a83b;margin:8px 0}
+.google-rating p{font-size:10px;line-height:1.7;color:#8196a0;margin:4px 0 0;max-width:210px}
+.google-review-empty{padding:42px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.google-review-icon{width:42px;height:42px;border-radius:12px;background:#e8f7fa;color:var(--blue);display:grid;place-items:center}
+.google-review-icon svg{width:20px}
+.google-review-empty h3{font:700 21px Manrope;letter-spacing:-.5px;margin:20px 0 8px}
+.google-review-empty p{max-width:480px;font-size:11px;line-height:1.9;color:#748b97;margin:0}
+.google-connect-link{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:12px 15px;border:1px solid #d7e8ed;border-radius:6px;color:var(--blue);font-size:10px;font-weight:700}
+.google-review-foot{display:flex;justify-content:space-between;gap:15px;margin-top:16px;color:#91a6b0;font-size:8px;letter-spacing:.6px}
+@media(max-width:700px){.google-reviews-head{display:block}.google-brand{display:inline-flex;margin-top:22px}.google-reviews-panel{grid-template-columns:1fr}.google-rating{padding:25px;border-right:0;border-bottom:1px solid #e8eff2}.google-rating-score{font-size:46px}.google-review-empty{padding:27px}.google-review-empty h3{font-size:18px}.google-review-foot{flex-direction:column}}
